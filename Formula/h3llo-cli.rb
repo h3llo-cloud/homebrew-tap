@@ -11,22 +11,22 @@ class H3lloCli < Formula
   on_macos do
     on_arm do
       url "https://dl.h3llo.cloud/cli/0.3.0/h3llo-cli_0.3.0_darwin_arm64.tar.gz"
-      sha256 "03d7f1f19b7c55e965a5b7aee47062bb7a0c5d13672b058f8734f4bd737bce0a"
+      sha256 "5e5faf8e14b67c832d35e15ae91646571f322ee7106ac40d514db4eb483ec85f"
     end
     on_intel do
       url "https://dl.h3llo.cloud/cli/0.3.0/h3llo-cli_0.3.0_darwin_amd64.tar.gz"
-      sha256 "c7108e9737fa26d219ec318ac3c40a70b828d8ba55321bbf3d07c87548cf39ae"
+      sha256 "7abfab1760e6132572fcff4eac4487ce9b604dfafd8fdb982ceb8d40f2e0c720"
     end
   end
 
   on_linux do
     on_arm do
       url "https://dl.h3llo.cloud/cli/0.3.0/h3llo-cli_0.3.0_linux_arm64.tar.gz"
-      sha256 "502ff9b45915b54c585c41bd8d900f0d6488230dad93319ca1b56aaf6f1b95b7"
+      sha256 "ea60b11c5eeb325c5fcd3a7489a9ee480af7af02b9b96714aea485470f6840af"
     end
     on_intel do
       url "https://dl.h3llo.cloud/cli/0.3.0/h3llo-cli_0.3.0_linux_amd64.tar.gz"
-      sha256 "4077df47dbe69438794ba6a95e6a3faa6b216a76e53a765e20c7d4f254ea04da"
+      sha256 "d41c60cbd127f2c8466a076b1340f68ed724b8249a25961b79f53b05b7086671"
     end
   end
 
